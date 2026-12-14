@@ -13,4 +13,4 @@
 ### 🤝 Open To
 - Collaborating on AI/ML & Python projects
 - Participating in hackathons and buildathons
-- Connecting with fellow developers on [LinkedIn](www.linkedin.com/in/adhayan-vishnoi-573160281)
+- Connecting with fellow developers on [LinkedIn](https://www.linkedin.com/in/adhayan-vishnoi-573160281)
