@@ -7,7 +7,7 @@
 ### About Me
 - 🎓 Pursuing **B.Tech in AI & ML** at **MIT Moradabad**
 - 💻 Built a solid foundation in **C**, currently focusing on **Python**
-- 🛠️ Built **`Campus Pulse`** & **`PromptWars Project`**
+- 🛠️ Built **`Campus Pulse`** 
 - 🚀 Up next: **DSA**, **Machine Learning**, and more real-world AI builds
 - 🎯 Goal: Turning ideas into real AI systems and growing into a solid **ML Engineer**
 ### 🤝 Open To
